@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SocketCord</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div id="server-bar" class="sidebar-servers">
+            <button class="add-btn" onclick="addServer()">+</button>
+        </div>
+        <div class="sidebar-channels">
+            <div id="server-header" class="header">Select Server</div>
+            <div id="channel-list"></div>
+            <button id="new-ch-btn" class="add-ch" onclick="addChannel()" style="display:none">+ Add Channel</button>
+        </div>
+        <main class="chat">
+            <div id="chat-header" class="header"># welcome</div>
+            <div id="msgs" class="msgs"></div>
+            <div class="input-wrap">
+                <input id="chat-input" type="text" placeholder="Message...">
+            </div>
+        </main>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
